@@ -12,7 +12,7 @@
     "@icons-pack/react-simple-icons": "^13.16.0",
     "date-fns": "^4.4.0",
     "lucide-react": "^1.79.0",
-    "motion": "^14.14.0",
+    "motion": "^15.0.2",
     "react": "^19.2.8",
     "react-dom": "^19.3.1",
     "recharts": "^3.11.3"
